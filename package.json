@@ -40,7 +40,6 @@
     "xcode": "open $(pwd)/example/ios/PencilKitExample.xcworkspace",
     "pod": "cd example/ios && bundle install && bundle exec pod install",
     "codegen": "yarn example react-native codegen --platform ios --path . --outputPath ios",
-    "prepack": "yarn build",
     "changeset": "changeset",
     "build": "bob build",
     "release:version": "changeset version && yarn install --mode=update-lockfile && yarn pod"
