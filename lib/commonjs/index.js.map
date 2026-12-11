@@ -1,0 +1,1 @@
+{"version":3,"names":["_PencilKit","require","_PencilKitUtil","PencilKitView","exports","PencilKit","_default","default"],"sourceRoot":"../../src","sources":["index.tsx"],"mappings":";;;;;;;;;;;;AAOA,IAAAA,UAAA,GAAAC,OAAA;AACA,IAAAC,cAAA,GAAAD,OAAA;AAEO,MAAME,aAAa,GAAAC,OAAA,CAAAD,aAAA,GAAGE,oBAAS;AAAC,IAAAC,QAAA,GAAAF,OAAA,CAAAG,OAAA,GACxBJ,aAAa","ignoreList":[]}

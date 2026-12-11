@@ -1,0 +1,1 @@
+{"version":3,"names":["PencilKitUtil","exports","isPencilKitAvailable","getAvailableTools"],"sourceRoot":"../../../src","sources":["util/PencilKitUtil.ts"],"mappings":";;;;;;AAAO,MAAMA,aAAa,GAAAC,OAAA,CAAAD,aAAA,GAAG;EAC3BE,oBAAoB,EAAEA,CAAA,KAAe,KAAK;EAC1CC,iBAAiB,EAAEA,CAAA,KAAgB;AACrC,CAAC","ignoreList":[]}

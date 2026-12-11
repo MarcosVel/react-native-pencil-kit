@@ -1,0 +1,1 @@
+{"version":3,"names":["NativeRNPencilKitUtil","PencilKitUtil","isPencilKitAvailable","getAvailableTools"],"sourceRoot":"../../../src","sources":["util/PencilKitUtil.ios.ts"],"mappings":"AAAA,OAAOA,qBAAqB,MAAM,+BAA+B;AAEjE,OAAO,MAAMC,aAAa,GAAG;EAC3BC,oBAAoB,EAAEF,qBAAqB,CAACE,oBAAoB;EAChEC,iBAAiB,EAAEH,qBAAqB,CAACG;AAC3C,CAAC","ignoreList":[]}

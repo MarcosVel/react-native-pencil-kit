@@ -36,7 +36,6 @@
     "lint:js": "eslint \"**/*.{js,ts,tsx}\"",
     "lint:ios": "./script/clang-lint.sh",
     "clean": "del-cli example/ios/build lib",
-    "prepare": "husky",
     "release": "yarn lint && yarn build && changeset publish --no-git-tag",
     "xcode": "open $(pwd)/example/ios/PencilKitExample.xcworkspace",
     "pod": "cd example/ios && bundle install && bundle exec pod install",
